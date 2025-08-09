@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "nearest3_home",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "station_id": "281", "north_direction_label": "Last Stop", "line": "Crosstown", "daytime_routes": "G", "complex_id": "606", "division": "IND", "ada_southbound": "1", "gtfs_stop_id": "G22", "structure": "Subway", "ada_notes": null, "stop_name": "Court Sq", "gtfs_longitude": "-73.943832", "ada_northbound": "1", "ada": "1", "south_direction_label": "Brooklyn", "cbd": "False", "borough": "Q", "gtfs_latitude": "40.746554", "distance_ft": 453.10853889516255 }, "geometry": { "type": "Point", "coordinates": [ -73.943832, 40.746554 ] } },
+{ "type": "Feature", "properties": { "station_id": "462", "north_direction_label": "Outbound", "line": "Flushing", "daytime_routes": "7", "complex_id": "606", "division": "IRT", "ada_southbound": "1", "gtfs_stop_id": "719", "structure": "Elevated", "ada_notes": null, "stop_name": "Court Sq", "gtfs_longitude": "-73.945264", "ada_northbound": "1", "ada": "1", "south_direction_label": "Manhattan", "cbd": "False", "borough": "Q", "gtfs_latitude": "40.747023", "distance_ft": 576.46508718030782 }, "geometry": { "type": "Point", "coordinates": [ -73.945264, 40.747023 ] } },
+{ "type": "Feature", "properties": { "station_id": "274", "north_direction_label": "Outbound", "line": "Queens Blvd", "daytime_routes": "E M", "complex_id": "606", "division": "IND", "ada_southbound": "0", "gtfs_stop_id": "F09", "structure": "Subway", "ada_notes": "Manhattan-bound only", "stop_name": "Court Sq-23 St", "gtfs_longitude": "-73.946", "ada_northbound": "1", "ada": "2", "south_direction_label": "Manhattan", "cbd": "False", "borough": "Q", "gtfs_latitude": "40.747846", "distance_ft": 927.52604108694663 }, "geometry": { "type": "Point", "coordinates": [ -73.946, 40.747846 ] } }
+]
+}

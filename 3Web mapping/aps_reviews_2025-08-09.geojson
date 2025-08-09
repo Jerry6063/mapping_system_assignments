@@ -1,0 +1,124 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9704751968384,
+          40.75388918270174
+        ]
+      },
+      "properties": {
+        "id": "pP3RvEytn8IAj6F1MU3F",
+        "address": null,
+        "facilityType": "Accessible Pedestrian Signal (APS)",
+        "rating": "up",
+        "tags": [
+          "Clear audio cues",
+          "Button reachable",
+          "High traffic noise"
+        ],
+        "comment": null,
+        "userId": "b0lwAL2nnadR8pyIF0UVF3XQcTx1",
+        "createdAt": "2025-08-08T04:02:51.179Z",
+        "updatedAt": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.97536754608156,
+          40.741266264285805
+        ]
+      },
+      "properties": {
+        "id": "lrtqlB3mZxaKiUpF9YPg",
+        "address": null,
+        "facilityType": "Tactile paving / guidance",
+        "rating": "up",
+        "tags": [
+          "Strong haptic feedback",
+          "Button reachable",
+          "High traffic noise"
+        ],
+        "comment": null,
+        "userId": "5gzFOaYRlPO6F56SsLN9APfZNia2",
+        "createdAt": "2025-08-07T22:45:20.163Z",
+        "updatedAt": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.97516369819643,
+          40.73300683186452
+        ]
+      },
+      "properties": {
+        "id": "cEfuYL6IHSX2grcQvbhz",
+        "address": null,
+        "facilityType": "Accessible Pedestrian Signal (APS)",
+        "rating": "up",
+        "tags": [
+          "Clear audio cues",
+          "Strong haptic feedback",
+          "Button reachable",
+          "Confusing intersection",
+          "High traffic noise"
+        ],
+        "comment": null,
+        "userId": "tZb6Swiak6ee3fH9pbZYeMJT5hh2",
+        "createdAt": "2025-08-07T21:08:01.665Z",
+        "updatedAt": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.97392183542253,
+          40.730958073771724
+        ]
+      },
+      "properties": {
+        "id": "5v8EfuaI0LqYT0Is55r5",
+        "address": null,
+        "facilityType": "Accessible Pedestrian Signal (APS)",
+        "rating": "down",
+        "tags": [],
+        "comment": null,
+        "userId": "tZb6Swiak6ee3fH9pbZYeMJT5hh2",
+        "createdAt": "2025-08-07T21:07:31.649Z",
+        "updatedAt": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9754104614258,
+          40.72923446651807
+        ]
+      },
+      "properties": {
+        "id": "npez7U0dBvESUVsPP5KD",
+        "address": null,
+        "facilityType": "Accessible Pedestrian Signal (APS)",
+        "rating": "down",
+        "tags": [],
+        "comment": null,
+        "userId": "tZb6Swiak6ee3fH9pbZYeMJT5hh2",
+        "createdAt": "2025-08-07T21:06:51.955Z",
+        "updatedAt": null
+      }
+    }
+  ]
+}

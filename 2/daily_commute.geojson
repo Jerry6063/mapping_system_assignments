@@ -1,0 +1,60 @@
+{
+  "type": "FeatureCollection",
+  "name": "daily_commute",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Home (near Jackson Ave, Long Island City)",
+        "note": "Approximate location for privacy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9447,
+          40.7455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Columbia University (Morningside Heights)",
+        "note": "Approximate location (Low Library)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9626,
+          40.8075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Approximate Commute Path (straight line)",
+        "note": "For analysis only; not a real route"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -73.9447,
+            40.7455
+          ],
+          [
+            -73.9626,
+            40.8075
+          ]
+        ]
+      }
+    }
+  ]
+}
